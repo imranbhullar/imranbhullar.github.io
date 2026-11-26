@@ -52,3 +52,4 @@ I'm always open to discussing new technologies, training opportunities, or autom
 * **Email:** [imran.bhullar@protonmail.com](mailto:imran.bhullar@protonmail.com)
 * **Twitter / X:** [@imranbhullar](https://x.com/imranbhullar)
 * **LinkedIn:** [linkedin.com/in/imranbhullar/](https://www.linkedin.com/in/imranbhullar/)
+* **Send me a file:** Prefer not to email attachments? Drop a config, log, script, or anything else you'd like help with (or share for a training/mentorship session) here instead: [share.imranbhullar.com](https://share.imranbhullar.com/upload/091dcde1-94f6-4dda-b3ec-0f1763bfb8f1) — no account needed, up to 50MB.
